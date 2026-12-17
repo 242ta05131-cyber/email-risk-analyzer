@@ -1,0 +1,14 @@
+
+BRANDS
+paypal: paypal.example
+cloudbox: cloudbox.example
+shopkart: shopkart.example
+greenfield: greenfield.example
+examplebank: examplebank.example
+
+SHORTENERS
+bit.ly
+tinyurl.com
+t.co
+is.gd
+shorturl.at

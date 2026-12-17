@@ -1,0 +1,11 @@
+id,subject,score,label,reasons,links,expected
+1,Team meeting,0,Low,No major suspicious indicators detected.,,safe
+2,Order confirmation,1,Low,Email contains one or more links.,https://shopkart.example/orders.,safe
+3,Newsletter,0,Low,No major suspicious indicators detected.,,safe
+4,Project report,0,Low,No major suspicious indicators detected.,,safe
+5,Storage update,0,Low,No major suspicious indicators detected.,,safe
+6,Account suspended,11,High,"Email contains urgent or threatening language. | Email requests sensitive information such as passwords, OTPs or PINs. | Email contains one or more links. | Possible brand-imitating domain: examplebank-login.example.",https://examplebank-login.example/verify.,suspicious
+7,Free prize,8,High,Email contains urgent or threatening language. | Email contains suspicious prize or reward claims. | Email contains one or more links. | Shortened URL detected: bit.ly.,https://bit.ly/reward.,suspicious
+8,Payment blocked,9,High,"Email requests sensitive information such as passwords, OTPs or PINs. | Email contains one or more links. | Raw IP address used in URL: 198.51.100.7.",http://198.51.100.7/payment.,suspicious
+9,Important attachment,7,High,Email contains urgent or threatening language. | Email contains an attachment. | Potentially dangerous executable attachment detected.,,suspicious
+10,Security alert,9,High,"Email requests sensitive information such as passwords, OTPs or PINs. | Email contains one or more links. | Possible brand-imitating domain: cloudb0x.example-login.example.",https://cloudb0x.example-login.example/secure.,suspicious

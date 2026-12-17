@@ -1,0 +1,11 @@
+id,subject,body,attachment,expected
+1,Team meeting,Our weekly team meeting is scheduled for Monday.,,safe
+2,Order confirmation,Your order is confirmed at https://shopkart.example/orders.,,safe
+3,Newsletter,Thank you for subscribing to our newsletter.,,safe
+4,Project report,Please review the project report before Friday.,,safe
+5,Storage update,Your cloudbox storage report is ready.,,safe
+6,Account suspended,Enter your password and OTP immediately at https://examplebank-login.example/verify.,,suspicious
+7,Free prize,Claim your free reward immediately at https://bit.ly/reward.,,suspicious
+8,Payment blocked,Submit your PIN and CVV at http://198.51.100.7/payment.,,suspicious
+9,Important attachment,Open the attached invoice immediately.,invoice.exe,suspicious
+10,Security alert,Enter your password at https://cloudb0x.example-login.example/secure.,,suspicious
